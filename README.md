@@ -47,7 +47,8 @@ whoami
 
 ## 📊 TryHackMe Stats
 
-<img src="https://tryhackme-badges.s3.amazonaws.com/Gopalpandey-boop.png" alt="TryHackMe Badge">
+<img width="903" height="986" alt="image" src="https://github.com/user-attachments/assets/ec4b59ad-7845-4e74-a5f1-2bc07cd8ad09" />
+
 
 ---
 
