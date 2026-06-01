@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Gopal Pandey 👋
 
-<!--
-**Gopalpandey-boop/Gopalpandey-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 Aspiring Penetration Tester | Gurugram, India
 
-Here are some ideas to get you started:
+## 🚀 Currently
+- 🌱 Learning Ethical Hacking on TryHackMe
+- 🎯 Working towards eJPT Certification
+- 💻 Practicing Linux & Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- Linux | Python | Networking
+- Nmap | Burp Suite (learning)
+- Web App Pentesting | OWASP Top 10
+
+## 📫 Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gopal_Pandey-blue)](https://www.linkedin.com/in/gopal-pandey-0031b7329)
