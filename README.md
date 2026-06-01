@@ -48,7 +48,7 @@ whoami
 ## 📊 TryHackMe Stats
 
 
-[![TryHackMe](https://tryhackme-badge.s3.amazonaws.com/gopalpandey0x1.png)](https://tryhackme.com/p/gopalpandey0x1)
+[![TryHackMe Profile](https://img.shields.io/badge/TryHackMe-gopalpandey0x1-red?style=for-the-badge&logo=tryhackme)](https://tryhackme.com/p/gopalpandey0x1)
 
 ---
 
